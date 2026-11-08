@@ -9,7 +9,7 @@
 ,
 "macOS:Apple Silicon": "failure"
 ,
-"Windows:Intel": "failure"
+"Windows:Intel": "success"
 ,
 "Windows:ARM": "success"
 ,

@@ -6,7 +6,7 @@
 | Linux | RISC-V | ❌ |
 | macOS | Intel | ✅ |
 | macOS | Apple Silicon | ❌ |
-| Windows | Intel | ❌ |
+| Windows | Intel | ✅ |
 | Windows | ARM | ✅ |
 | DragonFly BSD | Intel | ❌ |
 | FreeBSD | Intel | ❌ |
